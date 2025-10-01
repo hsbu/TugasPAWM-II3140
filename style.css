@@ -1,0 +1,412 @@
+@font-face {
+  font-family: "FantasqueSansMono";
+  src: url("fantasquesansmonoregular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-primary: #7ae0ca;
+  --color-secondary: #519975;
+  --color-tertiary: #64748b;
+  --color-background: #4a2c4f;
+  --color-background-overlay: #081d2dd8;
+  --color-accent: #ef4b44;
+  --color-danger: #9d174d;
+  --color-hover: #8de2d0ac;
+  --color-shadow: #1d1e1fb4;
+  --color-command: #73abad;
+  --color-error: #6d71b9d9;
+  --color-white: #fff;
+  --color-spotify-bg: #061826a7;
+  --color-spotify-border: #7ae0ca;
+  --color-spotify-icon: #1db954;
+  --color-spotify-text: #fff;
+  --color-spotify-track-info: #7ae0ca;
+  --background-image: url("438198.webp");
+
+  --step--2: clamp(0.7813rem, 0.7747rem + 0.0326vw, 0.8rem);
+  --step--1: clamp(0.9375rem, 0.9158rem + 0.1087vw, 1rem);
+  --step-0: clamp(1.125rem, 1.0815rem + 0.2174vw, 1.25rem);
+  --step-1: clamp(1.35rem, 1.2761rem + 0.3696vw, 1.5625rem);
+  --step-2: clamp(1.62rem, 1.5041rem + 0.5793vw, 1.9531rem);
+  --step-3: clamp(1.944rem, 1.771rem + 0.8651vw, 2.4414rem);
+  --step-4: clamp(2.3328rem, 2.0827rem + 1.2504vw, 3.0518rem);
+  --step-5: clamp(2.7994rem, 2.4462rem + 1.7658vw, 3.8147rem);
+  --step-ascii: clamp(1.125rem, 0.916rem + 1.4435vw, 3.0518rem);
+}
+
+a {
+  color: var(--color-primary);
+}
+
+a:hover {
+  color: var(--color-accent);
+}
+
+body {
+  background-color: var(--color-background);
+  background-image: var(--background-image);
+  background-attachment: scroll;
+  background-size: cover;
+  color: var(--color-secondary);
+  -moz-text-size-adjust: auto;
+  -webkit-text-size-adjust: auto;
+  text-size-adjust: auto;
+  font-family: 'FantasqueSansMono', 'Courier New', Consolas, Monaco, monospace;
+}
+
+.terminal-window {
+  border: 1px solid var(--color-primary);
+  background-color: var(--color-background-overlay);
+  border-radius: 4px;
+  width: 100%;
+  height: 100%;
+  min-height: 98vh;
+  box-shadow:
+    0 20px 25px -5px var(--color-shadow),
+    0 8px 10px -6px var(--color-shadow);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 10px 0 10px;
+  position: relative;
+  font-size: var(--step-0);
+  font-family: "FantasqueSansMono";
+}
+
+hr {
+  border: 1px ridge var(--color-primary);
+}
+.centered {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.header-icon {
+  padding-top: 2.5px;
+  font-size: 1.25rem;
+  color: var(--color-tertiary);
+}
+
+.github-icon:hover {
+  color: var(--color-accent);
+}
+
+.close-icon:hover {
+  color: var(--color-danger);
+}
+
+.ascii {
+  font-family: monospace;
+  white-space: pre-wrap;
+  display: inline-block;
+  font-size: var(--step-ascii);
+  padding-left: var(--step-2);
+  color: var(--color-hover);
+  overflow-wrap: break-word;
+  line-height: 1;
+}
+
+.name {
+  position: relative;
+  display: inline-block;
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+.name::after {
+  content: "------------------------------";
+  display: block;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.info-item i {
+  margin-right: 0.6rem;
+  min-width: 1.25rem;
+  text-align: center;
+}
+
+.link-text {
+  padding-left: 0.5rem;
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.link-text:hover {
+  color: var(--color-accent);
+}
+
+#contentscroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overflow-y: scroll;
+}
+.content-container {
+  display: flex;
+  flex-direction: row;
+  gap: 9rem;
+  flex-wrap: wrap;
+}
+
+.ascii-Hero {
+  flex-shrink: 0;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  text-align: left;
+  font-size: var(--step--1);
+  padding: var(--step-2);
+}
+
+@media (max-width: 1015px) {
+  .content-container {
+    flex-direction: column;
+    gap: 0rem;
+  }
+  .profile-info {
+    padding-top: var(--step--2);
+  }
+
+  .spotify-panel {
+    float: left;
+  }
+}
+
+#command {
+  color: var(--color-command);
+  text-shadow: 0 0 5px var(--color-command);
+}
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0.5rem;
+  z-index: 50;
+  background: transparent;
+  pointer-events: none;
+}
+
+.bottom-bar .spotify-panel {
+  pointer-events: auto;
+  margin: 15px;
+}
+
+/* Spotify styling */
+.spotify-panel {
+  background-color: var(--color-spotify-bg);
+  border: 1px solid var(--color-spotify-border);
+  border-radius: 4px;
+  max-width: max-content;
+  padding: 0.5rem;
+  position: relative;
+  float: right;
+  align-items: center;
+  font-size: var(--step--1);
+  color: var(--color-spotify-text);
+}
+
+.spotify-inner {
+  display: flex;
+  flex-direction: row;
+}
+
+.spotify-icon {
+  font-size: var(--step-3);
+  color: var(--color-spotify-icon);
+  display: flex;
+  margin-right: 0.5rem;
+  padding: 0.4rem;
+}
+
+.spotify-info {
+  margin-right: 1rem;
+  display: flex;
+}
+
+.track-info {
+  justify-content: center;
+  text-decoration: underline;
+  color: var(--color-spotify-track-info);
+}
+
+pre {
+  white-space: pre-wrap !important;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Terminal Section Styling */
+#terminal {
+  height: 55vh;
+  padding: 1rem;
+  margin: 1rem 0;
+  font-family: 'FantasqueSansMono', 'Courier New', monospace;
+  font-size: var(--step-0);
+}
+
+.command-prompt {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: var(--step-0 );
+}
+
+.prompt-text {
+  color: var(--color-command);
+  margin-right: 0.5rem;
+  font-weight: 600;
+}
+
+.typing-text {
+  color: var(--color-command);
+  margin-right: 0.2rem;
+}
+
+.terminal-output {
+  color: var(--color-secondary);
+  font-size: var(--step-0);
+  line-height: 1.4;
+}
+
+.terminal-output p {
+  margin: 0.25rem 0;
+}
+
+.projects-display {
+  margin-top: 10px;
+  position: relative;
+  min-height: 120px;
+}
+
+.project-item {
+  position: relative;
+  width: 100%;
+  opacity: 1;
+  visibility: visible;
+  margin-bottom: 15px;
+}
+
+.typewriter-title {
+  overflow: hidden;
+  border-right: .15em solid #73abad;
+  white-space: nowrap;
+  margin: 0;
+  letter-spacing: .10 em;
+  color: var(--color-secondary);
+  font-size: var(--step-0);
+}
+
+.typewriter-desc {
+  color: var(--color-secondary);
+  font-size: var(--step-0);
+  margin: 12px 2px 0 0;
+}
+
+.typewriter-link {
+  color: var(--color-command);
+  font-size: var(--step-0);
+  margin: 10px 20px 0 0 ;
+}
+
+.project-link:hover {
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  body {
+    overflow-y: auto;
+  }
+  
+  .terminal-window {
+    overflow-y: auto;
+    height: auto;
+    min-height: 100vh;
+  }
+  
+  #terminal {
+    height: auto;
+    min-height: 45vh;
+    padding: 0.5rem;
+  }
+  
+  .ascii {
+    padding-left: var(--step-1);
+  }
+  
+  .content-container {
+    gap: 1rem;
+  }
+  
+  .profile-info {
+    padding: var(--step--1);
+  }
+  
+  #contentscroll {
+    height: auto;
+    overflow-y: visible;
+  }
+}
+
+@media (max-width: 480px) {
+  #terminal {
+    height: auto;
+    min-height: 35vh;
+  }
+  
+  .terminal-window {
+    min-height: 100vh;
+    height: auto;
+  }
+  
+  .ascii {
+    padding-left: var(--step-0);
+  }
+  
+  .spotify-panel {
+    font-size: var(--step--2);
+    padding: 0.25rem;
+  }
+  
+  .spotify-icon {
+    font-size: var(--step-2);
+  }
+}
+
+@media (max-width: 320px) {
+  .header-icon {
+    font-size: 1rem;
+  }
+  
+  .ascii {
+    font-size: var(--step-0);
+    padding-left: var(--step--1);
+  }
+  
+  .typewriter-title,
+  .typewriter-desc,
+  .typewriter-link {
+    font-size: var(--step--1);
+  }
+}

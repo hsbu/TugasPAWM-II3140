@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio | terminal Welcome to my portfolio! — Type help for a list of supported commands."
+    />
+    <meta
+      name="keywords"
+      content="muhamad, hasbullah, faris, portfolio, HTML, CSS, hsbu, terminal terminal-portfolio"
+    />
+    <meta name="author" content="Muhamad Hasbullah Faris" />
+
+    <link
+      rel="preload"
+      href="fantasquesansmonoregular.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+
+    <link href="style.css" rel="stylesheet" />
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+    <title>Muhamad Hasbullah Faris</title>
+  </head>
+  <body>
+    <div class="terminal-window" role="main">
+      <header role="banner" aria-label="Site Header">
+        <a
+          href="https://github.com/hsbu/"
+          target="_blank"
+          aria-label="GitHub Profile"
+        >
+          <i
+            class="fa-brands fa-github header-icon github-icon"
+            aria-hidden="true"
+          ></i>
+        </a>
+
+        <div class="centered" aria-hidden="true">
+          <span>hasbullah@portfolio</span>
+        </div>
+
+        <a
+          href="#"
+          onclick="close_window(); return false;"
+          aria-label="Close Window"
+        >
+          <i
+            class="fa-solid fa-circle-xmark header-icon close-icon"
+            aria-hidden="true"
+          ></i>
+        </a>
+      </header>
+
+      <hr aria-hidden="true" />
+
+      <div id="contentscroll">
+        <div class="content-container">
+          <div class="ascii-Hero" role="presentation" aria-hidden="true">
+            <pre class="ascii">
+█░█ ▄▀█ █▀ █▄▄ █░█ █░░ █░░ ▄▀█ █░█
+█▀█ █▀█ ▄█ █▄█ █▄█ █▄▄ █▄▄ █▀█ █▀█
+            </pre>
+          </div>
+
+          <section class="profile-info" aria-labelledby="profile-heading">
+            <h1 id="profile-heading" class="sr-only">Profile Information</h1>
+
+            <div class="info-item">
+              <div class="name">
+                <i class="fa-solid fa-address-card" aria-hidden="true"></i>
+                <span>Muhamad Hasbullah Faris</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fa-solid fa-file-invoice" aria-hidden="true"></i>
+              <span>Resume</span>
+              <a
+                href="https://drive.google.com/file/d/1D7zS2PZeUuKanZuG33vi46Sgfcv3lSc_/view?usp=sharing"
+                class="link-text"
+                target="_blank"
+                aria-label="Download my resume"
+                >→ &nbsp;Download my resume...</a
+              >
+            </div>
+
+            <div class="info-item">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>GitHub</span>
+              <a
+                href="https://github.com/hsbu"
+                class="link-text"
+                target="_blank"
+                aria-label="GitHub hsbu"
+                >→ &nbsp;github/hsbu</a
+              >
+            </div>
+
+            <div class="info-item">
+              <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+              <span>Twitter</span>
+              <a
+                href="https://twitter.com/sere1nz"
+                class="link-text"
+                target="_blank"
+                aria-label="Twitter sere1nz"
+                >→ &nbsp;twitter/sere1nz</a
+              >
+            </div>
+
+            <div class="info-item">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/MuhamadHF/"
+                class="link-text"
+                target="_blank"
+                aria-label="LinkedIn MuhamadHF"
+                >→ &nbsp;linkedin/MuhamadHF</a
+              >
+            </div>
+
+            <div class="info-item">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              <span>Instagram</span>
+              <a
+                href="https://www.instagram.com/hasbullahfaris_/"
+                class="link-text"
+                target="_blank"
+                aria-label="Instagram hasbullahfaris_"
+                >→ &nbsp;instagram/hasbullahfaris_</a
+              >
+            </div>
+          </section>
+        </div>
+
+        <section id="terminal" aria-label="Terminal Display">
+          <div class="terminal-output">
+            <p>Welcome to my portfolio! - Type <span id="command">project</span> to see all the project I've been working on.</p>
+          </div>
+          
+          <div class="command-prompt">
+            <p><span class="prompt-text">[hasbullah@portfolio]~$</span></p>
+            <span class="typing-text">project</span>
+          </div>
+          
+          <div class="projects-display">
+            <div class="project-item" id="project1">
+              <div class="typewriter-container">
+                <div class="typewriter-line">
+                  <p class="typewriter-title">[Nusavarta]</p>
+                </div>
+                <div class="typewriter-line">
+                  <p class="typewriter-desc">An ai-powered cultural tourism app made using react native, google gemini, and google maps api.</p>
+                </div>
+                <div class="typewriter-line">
+                  <p class="typewriter-link"><a href="https://github.com/hsbu/nusavarta" target="_blank" class="project-link">check it out</a> →</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="project-item" id="project2">
+              <div class="typewriter-container">
+                <div class="typewriter-line">
+                  <p class="typewriter-title">[Turator]</p>
+                </div>
+                <div class="typewriter-line">
+                  <p class="typewriter-desc">A foundational scheduing appication made using java and scene builder.</p>
+                </div>
+                <div class="typewriter-line">
+                  <p class="typewriter-link"><a href="https://github.com/hsbu/TubesDRPL-IF2050" target="_blank" class="project-link">check it out</a> →</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="project-item" id="project3">
+              <div class="typewriter-container">
+                <div class="typewriter-line">
+                  <p class="typewriter-title">Spakbor Hills</p>
+                </div>
+                <div class="typewriter-line">
+                  <p class="typewriter-desc">A 2d pixel farming games made using java and core object-oriented programming principles.</p>
+                </div>
+                <div class="typewriter-line">
+                  <p class="typewriter-link"><a href="https://github.com/hsbu/TubesOOP-IF2010" target="_blank" class="project-link">check it out</a> →</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="bottom-bar" role="contentinfo">
+        <div class="spotify-panel" aria-label="Now Playing on Spotify">
+          <div class="spotify-inner">
+            <i class="fa-brands fa-spotify spotify-icon" aria-hidden="true"></i>
+            <div class="track-info">
+              <a
+                href="#"
+                target="_blank"
+                aria-label="Now listening to track on Spotify"
+              >
+                <div class="spotify-info">Now Listening to:</div>
+                <div id="track" aria-label="Track name">
+                  Track: <span id="track-name">Home</span>
+                </div>
+                <div id="song" aria-label="Artist name">
+                  Artist: <span id="artist-name">Bruno Major</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <audio autoplay loop style="display: none;">
+        <source src="Bruno Major - Home.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </body>
+</html>
